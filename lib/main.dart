@@ -127,7 +127,7 @@ class MyApp extends StatelessWidget {
                       backgroundColor: Color(0xff0D80F2),
                       padding: EdgeInsets.symmetric(
                         horizontal: 10,
-                        vertical: 5,
+                        vertical: 10,
                       ),
                       shape: RoundedRectangleBorder(
                         borderRadius: BorderRadius.circular(10),
